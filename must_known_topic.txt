@@ -1,0 +1,56 @@
+****Level 1 (Must Know)****
+
+Be able to solve questions without looking at notes.
+
+Creating arrays
+Shape
+Dimensions
+Data types
+Indexing
+Slicing
+Reshape
+Flatten
+Transpose
+Broadcasting
+Vectorized operations
+Boolean indexing
+Fancy indexing
+Sorting
+Argsort
+Argmax
+Argmin
+Sum
+Mean
+Max
+Min
+Axis
+Concatenate
+Stack
+Split
+
+If you master these, you're already ahead of many beginners.
+
+******************Level 2 (Important)*************
+Random module
+Linear algebra basics
+Matrix multiplication
+Dot product
+Matrix inverse (know when it's used, not just how)
+Eigenvalues (basic awareness)
+Unique
+Where
+Clip
+Nan handling
+
+*************************Level 3 (Advanced)*************
+
+These are useful later but not immediately necessary:
+
+Memory layout
+Strides
+Views vs Copies (important concept)
+Structured arrays
+Record arrays
+Masked arrays
+Broadcasting tricks
+Performance optimization

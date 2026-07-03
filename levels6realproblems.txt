@@ -1,0 +1,191 @@
+🟢 LEVEL 1 — Foundation (Arrays + Shape Thinking)
+1. Student marks list
+
+Problem: Create a NumPy array of 10 student marks.
+
+Concepts: np.array, 1D arrays
+Hint: Think raw data storage.
+
+2. Pass/Fail check
+
+Problem: From marks, mark students as pass if ≥ 50.
+
+Concepts: boolean indexing
+Hint: filtering data
+
+3. Count passed students
+
+Problem: Count how many students passed.
+
+Concepts: np.sum(boolean)
+Hint: True = 1
+
+4. Class average
+
+Problem: Find average marks.
+
+Concepts: mean()
+
+5. Highest & lowest scorer
+
+Problem: Find max and min marks.
+
+Concepts: max(), min()
+
+🟡 LEVEL 2 — Indexing + Slicing Thinking
+6. Top 3 scorers (values)
+
+Problem: Get top 3 marks.
+
+Concepts: sort, slicing
+
+7. Top 3 student positions
+
+Problem: Get indices of top 3 scorers.
+
+Concepts: argsort
+
+8. Reorder students
+
+Problem: Sort marks AND keep student names aligned.
+
+Concepts: argsort, indexing
+
+9. Reverse class ranking
+
+Problem: Rank students high → low.
+
+Concepts: slicing [::-1]
+
+10. Extract middle students
+
+Problem: Take students from index 3 to 7.
+
+Concepts: slicing [start:end]
+
+🟠 LEVEL 3 — 2D Thinking (Real Class Data)
+11. Class dataset
+
+Problem: Create array (students × subjects)
+
+Concepts: 2D arrays, reshape
+
+12. Get one student’s marks
+
+Problem: Extract row for student 2.
+
+Concepts: row indexing
+
+13. Get one subject marks
+
+Problem: Extract column for subject 1.
+
+Concepts: column slicing
+
+14. Class average per subject
+
+Problem: Mean of each column.
+
+Concepts: axis=0
+
+15. Student total marks
+
+Problem: Sum each row.
+
+Concepts: axis=1
+
+🔵 LEVEL 4 — Real Analytics Thinking
+16. Find topper per subject
+
+Problem: Find highest scorer in each column.
+
+Concepts: argmax(axis=0)
+
+17. Find weakest student
+
+Problem: Lowest total marks student.
+
+Concepts: argmin(axis=1)
+
+18. Normalize marks (0–1 scale)
+
+Problem: Scale marks between 0 and 1.
+
+Concepts: min-max scaling
+
+19. Replace failing marks with 50
+
+Problem: Any mark < 40 becomes 50.
+
+Concepts: boolean assignment
+
+20. Count failed subjects per student
+
+Problem: Count marks < 50 per row.
+
+Concepts: boolean + axis sum
+
+🟣 LEVEL 5 — Broadcasting + Real ML Logic
+21. Add bonus marks
+
+Problem: Add +5 to all students.
+
+Concepts: broadcasting
+
+22. Subject-wise difficulty adjustment
+
+Problem: Add different bonus per subject.
+
+Concepts: broadcasting (row/column vectors)
+
+23. Standardize marks
+
+Problem: (x - mean) / std
+
+Concepts: normalization
+
+24. Identify outliers
+
+Problem: marks > 90 or < 20
+
+Concepts: boolean masking
+
+25. Filter top performers
+
+Problem: students with avg > 75
+
+Concepts: axis + boolean filtering
+
+🔴 LEVEL 6 — Real AI/Data Engineering Thinking
+26. Split dataset (train/test)
+
+Problem: First 80% train, rest test
+
+Concepts: slicing
+
+27. Shuffle dataset
+
+Problem: Randomly shuffle rows
+
+Concepts: np.random.permutation
+
+28. Batch processing
+
+Problem: Split data into batches of size 5
+
+Concepts: reshape, slicing
+
+29. Image cropping simulation
+
+Problem: Crop a 2D “image matrix”
+
+Concepts: 2D slicing
+
+30. Feature/Label split (ML dataset)
+
+Problem: Last column = target, rest = features
+
+X = data[:, :-1]
+y = data[:, -1]
+
+Concepts: real ML pipeline structure
